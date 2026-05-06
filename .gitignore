@@ -1,0 +1,28 @@
+# =========================
+# Data (external)
+# =========================
+data/*
+!data/.gitkeep
+
+# =========================
+# Results (generated)
+# =========================
+results/raw/*
+!results/raw/.gitkeep
+
+# =========================
+# C++ build directories
+# =========================
+src/cpp/**/build/
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+
+# =========================
+# OS / editor noise
+# =========================
+.DS_Store
+Thumbs.db
